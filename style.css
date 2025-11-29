@@ -1,0 +1,49 @@
+* {
+    box-sizing: border-box;
+}
+
+.header {
+    background-color: #00b7eb;
+}
+
+.hero {
+    background-color: #FF0000;
+}
+
+.content {
+    background-color: #00FF00;
+    width: 100%;
+}
+
+.sidebar {
+    background-color: #800080;
+    width: 100%;
+}
+
+.footer {
+    background-color: #444444;
+}
+
+body {
+    margin: 0px !important;
+}
+
+@media (min-width: 640px) {
+
+        .main {
+            display: flex;
+        }
+
+        .content {
+                width: 50%;
+        }
+
+        .sidebar {
+                width: 50%;
+            }
+        }   
+
+div {
+    text-align: center;
+    padding: 20px;
+}
